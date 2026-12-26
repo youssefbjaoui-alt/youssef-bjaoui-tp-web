@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre — Feuille — Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="entete">
+        <h1>Pierre — Feuille — Ciseaux</h1>
+        <p>Premier à 5 points remporte la partie</p>
+    </header>
+
+    <main class="conteneur">
+        <section class="tableau-scores">
+            <article class="carte-score">
+                <h2>Joueur</h2>
+                <p id="score-joueur" class="score">0</p>
+            </article>
+            <article class="carte-score">
+                <h2>Ordinateur</h2>
+                <p id="score-ordi" class="score">0</p>
+            </article>
+        </section>
+
+        <section class="zone-choix">
+            <h2>Choisissez votre coup :</h2>
+            <div class="boutons-choix">
+                <button type="button" id="btn-pierre" class="btn-coup">Pierre</button>
+                <button type="button" id="btn-feuille" class="btn-coup">Feuille</button>
+                <button type="button" id="btn-ciseaux" class="btn-coup">Ciseaux</button>
+            </div>
+        </section>
+
+        <section class="zone-resultat">
+            <p id="details-manche" class="details-manche">En attente d'un premier coup...</p>
+            <p id="annonce-resultat" class="annonce-resultat"></p>
+            <button type="button" id="btn-rejouer" class="btn-rejouer">Rejouer / Réinitialiser</button>
+        </section>
+
+        <section class="zone-historique">
+            <h2>Historique des manches</h2>
+            <ul id="liste-historique" class="liste-historique"></ul>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p>TP Programmation Web — ESEN La Manouba</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

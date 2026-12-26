@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar El Bey — Restaurant Traditionnel Tunisien</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header class="entete">
+        <div class="conteneur-nav">
+            <a href="#accueil" class="logo">Dar El Bey</a>
+            <button type="button" id="btn-menu" class="bouton-hamburger" aria-label="Ouvrir le menu">&#9776;</button>
+            <nav id="menu-principal" class="navigation">
+                <ul class="liste-nav">
+                    <li><a href="#accueil" class="lien-nav">Accueil</a></li>
+                    <li><a href="#carte" class="lien-nav">Carte des plats</a></li>
+                    <li><a href="#apropos" class="lien-nav">À propos</a></li>
+                    <li><a href="#reservation" class="lien-nav">Réservation</a></li>
+                    <li><a href="#contact" class="lien-nav">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="accueil" class="section-hero">
+            <div class="contenu-hero">
+                <h1>Saveurs Authentiques de Tunisie</h1>
+                <p>Une cuisine généreuse préparée chaque jour avec des produits frais du terroir.</p>
+                <a href="#reservation" class="bouton-principal">Réserver une table</a>
+            </div>
+        </section>
+
+        <section id="carte" class="section-page">
+            <h2>Notre Carte des Plats</h2>
+            <p class="sous-titre">Découvrez nos spécialités préparées selon les recettes traditionnelles.</p>
+
+            <div class="grille-plats">
+                <article class="carte-plat">
+                    <img src="brik.jpg" alt="Brik à l'œuf et au thon croustillant">
+                    <div class="details-plat">
+                        <h3>Brik à l'Œuf &amp; Thon</h3>
+                        <p>Feuille de malsouka dorée, œuf coulant, thon, câpres et persil frais.</p>
+                        <span class="prix">8.500 DT</span>
+                    </div>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="couscous.jpg" alt="Couscous royal à l'agneau et légumes">
+                    <div class="details-plat">
+                        <h3>Couscous Royal à l'Agneau</h3>
+                        <p>Semoule fine roulée à la main, viande d'agneau fondante, pois chiches et légumes de saison.</p>
+                        <span class="prix">24.000 DT</span>
+                    </div>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="tajine.jpg" alt="Tajine tunisien au poulet et fromage">
+                    <div class="details-plat">
+                        <h3>Tajine Tunisien au Poulet</h3>
+                        <p>Gratin parfumé au curcuma, blanc de poulet fermier, persil et fromage affiné.</p>
+                        <span class="prix">14.000 DT</span>
+                    </div>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="baklawa.jpg" alt="Assortiment de baklavas aux amandes et pistaches">
+                    <div class="details-plat">
+                        <h3>Baklava Maison</h3>
+                        <p>Pâte feuilletée croustillante garnie d'amandes grillées, pistaches et sirop léger.</p>
+                        <span class="prix">7.000 DT</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="apropos" class="section-page section-alternee">
+            <h2>À Propos de Dar El Bey</h2>
+            <div class="contenu-apropos">
+                <p>
+                    Fondé au cœur de La Manouba, <strong>Dar El Bey</strong> célèbre le patrimoine culinaire tunisien dans un cadre chaleureux et familial.
+                </p>
+                <p>
+                    Nos épices sont sélectionnées auprès de producteurs locaux et nos plats sont mijotés lentement pour préserver toute l'authenticité des recettes d'antan.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section Réservation -->
+        <section id="reservation" class="section-page">
+            <h2>Réserver une Table</h2>
+            <p class="sous-titre">Remplissez le formulaire ci-dessous pour confirmer votre venue.</p>
+
+            <form id="form-reservation" class="formulaire-reservation" action="#" method="post">
+                <fieldset>
+                    <legend>Informations de réservation</legend>
+
+                    <div class="groupe-champ">
+                        <label for="nom">Nom complet :</label>
+                        <input type="text" id="nom" name="nom" placeholder="Ex : Sami Ben Ali">
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="date">Date de réservation :</label>
+                        <input type="date" id="date" name="date">
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="personnes">Nombre de personnes (1 à 12) :</label>
+                        <input type="number" id="personnes" name="personnes" min="1" max="12" placeholder="Ex : 4">
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="remarque">Remarque (allergies, occasion spéciale) :</label>
+                        <textarea id="remarque" name="remarque" rows="3" cols="40" placeholder="Optionnel..."></textarea>
+                    </div>
+
+                    <div class="actions-formulaire">
+                        <button type="submit" class="bouton-principal">Confirmer la réservation</button>
+                        <button type="reset" class="bouton-secondaire">Effacer</button>
+                    </div>
+
+                    <p id="message-reservation" class="message-retour"></p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pied de page avec horaires et coordonnées -->
+    <footer id="contact" class="pied-page">
+        <div class="grille-pied">
+            <div>
+                <h3>Dar El Bey</h3>
+                <p>L'art de la table tunisienne depuis 2015.</p>
+            </div>
+            <div>
+                <h3>Horaires d'ouverture</h3>
+                <ul>
+                    <li>Mardi - Vendredi : 12h00 - 23h00</li>
+                    <li>Samedi - Dimanche : 12h00 - 00h00</li>
+                    <li>Lundi : Fermé</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Coordonnées</h3>
+                <p>Avenue Habib Bourguiba, La Manouba</p>
+                <p>Téléphone : <a href="tel:+21671000000">+216 71 000 000</a></p>
+                <p>Email : <a href="mailto:contact@darelbey.tn">contact@darelbey.tn</a></p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Dar El Bey — Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

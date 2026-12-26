@@ -1,0 +1,354 @@
+/* Réinitialisation et base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #2b2b2b;
+    background-color: #faf7f2;
+}
+
+/* En-tête et navigation */
+.entete {
+    background-color: #1f3a3d;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.conteneur-nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #e6b85c;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.bouton-hamburger {
+    display: none;
+    background: none;
+    border: 1px solid #e6b85c;
+    color: #e6b85c;
+    font-size: 1.5rem;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+.liste-nav {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+.lien-nav {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.lien-nav:hover {
+    color: #e6b85c;
+}
+
+/* Section Accueil (Hero) */
+.section-hero {
+    background-color: #2c4f52;
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.contenu-hero {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: rgba(31, 58, 61, 0.85);
+    padding: 35px 25px;
+    border-radius: 8px;
+}
+
+.contenu-hero h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #e6b85c;
+}
+
+.contenu-hero p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+/* Boutons */
+.bouton-principal {
+    display: inline-block;
+    background-color: #c86d3b;
+    color: #ffffff;
+    padding: 12px 24px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.bouton-principal:hover {
+    background-color: #a85528;
+}
+
+.bouton-secondaire {
+    background-color: #777777;
+    color: #ffffff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.bouton-secondaire:hover {
+    background-color: #555555;
+}
+
+/* Sections générales */
+.section-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.section-alternee {
+    background-color: #f0e9df;
+    max-width: 100%;
+}
+
+.section-alternee h2,
+.section-alternee .contenu-apropos {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-page h2 {
+    text-align: center;
+    font-size: 1.9rem;
+    color: #1f3a3d;
+    margin-bottom: 10px;
+}
+
+.sous-titre {
+    text-align: center;
+    color: #555555;
+    margin-bottom: 35px;
+}
+
+/* Carte des plats en CSS Grid avec transitions */
+.grille-plats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.carte-plat {
+    background-color: #ffffff;
+    border: 1px solid #e0d8cc;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carte-plat:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.carte-plat img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.details-plat {
+    padding: 20px;
+}
+
+.details-plat h3 {
+    color: #1f3a3d;
+    margin-bottom: 8px;
+}
+
+.details-plat p {
+    color: #555555;
+    margin-bottom: 12px;
+}
+
+.prix {
+    display: inline-block;
+    font-weight: bold;
+    color: #c86d3b;
+    font-size: 1.1rem;
+}
+
+/* À propos */
+.contenu-apropos p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 1.05rem;
+}
+
+/* Formulaire de réservation */
+.formulaire-reservation {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #e0d8cc;
+}
+
+fieldset {
+    border: 1px solid #c86d3b;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1f3a3d;
+    padding: 0 8px;
+}
+
+.groupe-champ {
+    margin-bottom: 16px;
+}
+
+.groupe-champ label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.groupe-champ input,
+.groupe-champ textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.groupe-champ input:focus,
+.groupe-champ textarea:focus {
+    border-color: #1f3a3d;
+    outline: none;
+}
+
+.actions-formulaire {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.message-retour {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.erreur {
+    color: #b00020;
+}
+
+.succes {
+    color: #1b6e32;
+}
+
+/* Pied de page */
+.pied-page {
+    background-color: #1f3a3d;
+    color: #ffffff;
+    padding: 40px 20px 20px;
+}
+
+.grille-pied {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.pied-page h3 {
+    color: #e6b85c;
+    margin-bottom: 12px;
+}
+
+.pied-page ul {
+    list-style-type: none;
+}
+
+.pied-page li,
+.pied-page p {
+    margin-bottom: 6px;
+}
+
+.pied-page a {
+    color: #e6b85c;
+    text-decoration: none;
+}
+
+.pied-page a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #35585c;
+    padding-top: 15px;
+    font-size: 0.9rem;
+}
+
+/* Responsive : tablette et mobile */
+@media (max-width: 768px) {
+    .bouton-hamburger {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .navigation.ouverte {
+        display: block;
+    }
+
+    .liste-nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .grille-plats,
+    .grille-pied {
+        grid-template-columns: 1fr;
+    }
+}

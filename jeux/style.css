@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fefce8;
+    color: #1e293b;
+}
+
+.entete {
+    background-color: #9a3412;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.conteneur {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.tableau-scores {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.carte-score {
+    background-color: #ffffff;
+    border: 1px solid #fed7aa;
+    border-radius: 8px;
+    padding: 18px;
+    text-align: center;
+}
+
+.score {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #9a3412;
+    margin-top: 8px;
+    transition: transform 0.25s;
+}
+
+.score.anime {
+    transform: scale(1.25);
+}
+
+.zone-choix,
+.zone-resultat,
+.zone-historique {
+    background-color: #ffffff;
+    border: 1px solid #fed7aa;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.zone-choix h2,
+.zone-historique h2 {
+    margin-bottom: 14px;
+    color: #9a3412;
+}
+
+.boutons-choix {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn-coup {
+    background-color: #ea580c;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 22px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-coup:hover {
+    background-color: #c2410c;
+    transform: translateY(-3px);
+}
+
+.details-manche {
+    margin-bottom: 8px;
+    color: #475569;
+}
+
+.annonce-resultat {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    min-height: 30px;
+    color: #0f172a;
+}
+
+.btn-rejouer {
+    background-color: #1e293b;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-rejouer:hover {
+    background-color: #0f172a;
+}
+
+.liste-historique {
+    list-style-type: none;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.liste-historique li {
+    background-color: #fff7ed;
+    border-left: 4px solid #ea580c;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.pied-page {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef Bjaoui — CV &amp; Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="entete">
+        <div class="conteneur-nav">
+            <a href="#presentation" class="logo">Youssef Bjaoui</a>
+            <nav class="navigation">
+                <ul class="liste-nav">
+                    <li><a href="#formation" class="lien-nav">Formation</a></li>
+                    <li><a href="#experiences" class="lien-nav">Expériences</a></li>
+                    <li><a href="#competences" class="lien-nav">Compétences</a></li>
+                    <li><a href="#projets" class="lien-nav">Projets</a></li>
+                    <li><a href="#contact" class="lien-nav">Contact</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="btn-theme" class="bouton-theme">Mode sombre</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="presentation" class="section-hero">
+            <div class="conteneur-hero">
+                <img src="logo.jpg" alt="Photo de profil de Youssef Bjaoui" class="photo-profil">
+                <div class="texte-hero">
+                    <h1>Youssef Bjaoui</h1>
+                    <p class="sous-titre-hero">Étudiant en 2ème année Licence Business Intelligence (ESEN La Manouba)</p>
+                    <p class="bio">
+                        Passionné par l'analyse de données, la Business Intelligence et le développement web front-end. Je conçois des solutions analytiques et des interfaces web modernes, claires et performantes.
+                    </p>
+                    <a href="#contact" class="bouton-principal">Me contacter</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="formation" class="section-page">
+            <h2>Formation</h2>
+            <div class="liste-chronologie">
+                <article class="carte-element">
+                    <span class="periode">2025 — Présent</span>
+                    <h3>Licence en Business Intelligence (BI)</h3>
+                    <p class="etablissement">École Supérieure d'Économie Numérique (ESEN) — La Manouba</p>
+                    <p>Programmation web (HTML, CSS, JavaScript), bases de données SQL, algorithmique, statistiques et analyse décisionnelle.</p>
+                </article>
+
+                <article class="carte-element">
+                    <span class="periode">2025</span>
+                    <h3>Baccalauréat</h3>
+                    <p class="etablissement">Lycée secondaire — Tunisie</p>
+                    <p>Acquisition des bases scientifiques, mathématiques et informatiques.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="experiences" class="section-page section-alternee">
+            <h2>Expériences &amp; Activités</h2>
+            <div class="liste-chronologie">
+                <article class="carte-element">
+                    <span class="periode">2026</span>
+                    <h3>Projets Académiques en Développement Web &amp; Data</h3>
+                    <p class="etablissement">ESEN La Manouba</p>
+                    <p>Conception d'applications web responsives en HTML5, CSS3 et JavaScript natif, ainsi que manipulation et visualisation de jeux de données sous Python, SQL et Power BI.</p>
+                </article>
+
+                <article class="carte-element">
+                    <span class="periode">2025 — 2026</span>
+                    <h3>Formation Complémentaire CS50 &amp; Projets Personnels</h3>
+                    <p class="etablissement">Auto-formation &amp; GitHub</p>
+                    <p>Développement d'automatisations de flux de données, création d'interfaces interactives et versionnement de code avec Git et GitHub.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="competences" class="section-page">
+            <h2>Compétences</h2>
+            <div class="grille-competences">
+                <article class="carte-competence">
+                    <h3>Développement Web</h3>
+                    <div class="element-competence">
+                        <div class="entete-barre">
+                            <span>HTML5 &amp; CSS3 (Flexbox / Grid)</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="fond-barre">
+                            <div class="niveau-barre" data-niveau="85%"></div>
+                        </div>
+                    </div>
+                    <div class="element-competence">
+                        <div class="entete-barre">
+                            <span>JavaScript (DOM &amp; Événements)</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="fond-barre">
+                            <div class="niveau-barre" data-niveau="75%"></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="carte-competence">
+                    <h3>Data &amp; Business Intelligence</h3>
+                    <div class="element-competence">
+                        <div class="entete-barre">
+                            <span>SQL &amp; Modélisation</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="fond-barre">
+                            <div class="niveau-barre" data-niveau="80%"></div>
+                        </div>
+                    </div>
+                    <div class="element-competence">
+                        <div class="entete-barre">
+                            <span>Python / Excel / Power BI</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="fond-barre">
+                            <div class="niveau-barre" data-niveau="75%"></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="projets" class="section-page section-alternee">
+            <h2>Mes Projets</h2>
+            <div class="grille-projets">
+                <article class="carte-projet">
+                    <h3>Site Vitrine Restaurant — Dar El Bey</h3>
+                    <p>Site web responsive avec menu hamburger en JavaScript, grille de plats CSS Grid et formulaire de réservation validé côté client.</p>
+                    <p class="tags">HTML5 • CSS3 • JavaScript</p>
+                    <a href="../restaurant/index.html" class="lien-projet">Voir le projet</a>
+                </article>
+
+                <article class="carte-projet">
+                    <h3>Tableau de Bord Analyse de Données</h3>
+                    <p>Nettoyage de données, requêtes SQL et création d'indicateurs clés de performance (KPI) pour le suivi commercial.</p>
+                    <p class="tags">SQL • Python • Power BI</p>
+                    <a href="#contact" class="lien-projet">Demander une démo</a>
+                </article>
+
+                <article class="carte-projet">
+                    <h3>Annuaire Interactif d'Artisans</h3>
+                    <p>Interface web permettant de filtrer et consulter des profils professionnels avec mise en page adaptative.</p>
+                    <p class="tags">HTML5 • CSS3 • JavaScript</p>
+                    <a href="#contact" class="lien-projet">En savoir plus</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section-page">
+            <h2>Contact</h2>
+            <p class="sous-titre">Une question ou une opportunité de stage ? Envoyez-moi un message.</p>
+
+            <form id="form-contact" class="formulaire-contact" action="#" method="post">
+                <fieldset>
+                    <legend>Formulaire de contact</legend>
+
+                    <div class="groupe-champ">
+                        <label for="nom">Nom complet :</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom">
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="email">Adresse e-mail :</label>
+                        <input type="email" id="email" name="email" placeholder="exemple@domaine.com">
+                    </div>
+
+                    <div class="groupe-champ">
+                        <label for="message">Votre message :</label>
+                        <textarea id="message" name="message" rows="4" cols="40" placeholder="Écrivez votre message ici..."></textarea>
+                    </div>
+
+                    <button type="submit" class="bouton-principal">Envoyer le message</button>
+                    <p id="retour-contact" class="message-retour"></p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <button type="button" id="btn-haut" class="bouton-haut" aria-label="Retour en haut">&#8593;</button>
+
+    <footer class="pied-page">
+        <p>&copy; 2026 Youssef Bjaoui — Portfolio Étudiant ESEN La Manouba</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
